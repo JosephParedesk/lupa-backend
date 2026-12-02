@@ -1,0 +1,50 @@
+{
+  "proveedor": {
+    "razonSocial": "Lácteos La Pradera S.A.S.",
+    "nit": "901234567",
+    "digitoVerificacion": "2"
+  },
+  "numero": "LP-3318",
+  "fecha": "2026-11-28",
+  "vencimiento": "2026-12-13",
+  "cufe": "29dd2813998fbc48ab33a53a488f96cc4129bcd588109d5f70dc4b4bd952e3aed5d454790f9402364c7db4ca3d563bda",
+  "lineas": [
+    {
+      "descripcion": "Leche entera 1 L x 12 und",
+      "cantidad": 3,
+      "valorUnitario": 36000,
+      "descuento": 0,
+      "tarifaIva": 0,
+      "total": 108000
+    },
+    {
+      "descripcion": "Arequipe 250 g x 24 und",
+      "cantidad": 1,
+      "valorUnitario": 84000,
+      "descuento": 0,
+      "tarifaIva": 5,
+      "total": 84000
+    }
+  ],
+  "subtotal": 192000,
+  "iva": [
+    {
+      "tarifa": 0,
+      "base": 108000,
+      "valor": 0
+    },
+    {
+      "tarifa": 5,
+      "base": 84000,
+      "valor": 4200
+    }
+  ],
+  "retenciones": [
+    {
+      "tipo": "ReteFuente",
+      "valor": 4800
+    }
+  ],
+  "total": 191400,
+  "ilegibles": []
+}

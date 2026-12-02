@@ -1,0 +1,58 @@
+{
+  "proveedor": {
+    "razonSocial": "Distribuciones El Trigal S.A.S.",
+    "nit": "900123456",
+    "digitoVerificacion": "8"
+  },
+  "numero": "FE-1057",
+  "fecha": "2026-11-27",
+  "vencimiento": "2026-12-27",
+  "cufe": "fb26b4321b85ded084d12af418758699a1ef32c93caeb7af0e6c98a5f69ead25f3156a0b455c54f69cfccbafba2abcb5",
+  "lineas": [
+    {
+      "descripcion": "Arroz blanco 500 g x 24 und",
+      "cantidad": 2,
+      "valorUnitario": 38000,
+      "descuento": 0,
+      "tarifaIva": 19,
+      "total": 76000
+    },
+    {
+      "descripcion": "Aceite vegetal 1 L x 12 und",
+      "cantidad": 1,
+      "valorUnitario": 96000,
+      "descuento": 6000,
+      "tarifaIva": 19,
+      "total": 96000
+    },
+    {
+      "descripcion": "Huevo AA x 30 und",
+      "cantidad": 4,
+      "valorUnitario": 15000,
+      "descuento": 0,
+      "tarifaIva": 0,
+      "total": 60000
+    }
+  ],
+  "subtotal": 232000,
+  "iva": [
+    {
+      "tarifa": 19,
+      "base": 172000,
+      "valor": 32680
+    },
+    {
+      "tarifa": 0,
+      "base": 60000,
+      "valor": 0
+    }
+  ],
+  "retenciones": [
+    {
+      "tipo": "ReteFuente",
+      "valor": 5800
+    }
+  ],
+  "total": 258880,
+  "ilegibles": []
+}
